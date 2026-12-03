@@ -1,0 +1,5 @@
+NAME="NailOs"
+PRETTY_NAME="NailOs"
+ID=nailos
+ID_LIKE=arch
+BUILD_ID=rolling
